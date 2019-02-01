@@ -1,11 +1,11 @@
 **在脚本同目录创建jtl和ResultReport文件夹，执行脚本会批量将jtl文件夹下的报告文件转换为html报告并放入ResultReport文件夹**
 
-**linux（centos）脚本：**
+## linux（centos）脚本：
 ----
 
 ----
 
-**windows脚本：**
+## windows脚本：
 ```
 @echo off
 @set h=%time:~0,2%
